@@ -1,0 +1,8 @@
+{
+  "name": "마음콩콩",
+  "description": "초등학생도 쉽게 쓰는 파스텔톤 오늘의 할 일과 유아~청소년 행동발달 체크·해석·대응·전문가 조언 가이드",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
